@@ -3,6 +3,11 @@
 Varje version registreras automatiskt i behandlingshistoriken när den startas första gången, med
 fingeravtryck och lista över ändrade filer. Här beskrivs vad ändringarna innebär.
 
+## 2026.12.01-1
+
+- start.bat känner igen en inaktuell Python-miljö (.venv) och skapar en ny. Det händer när uv uppdaterar
+  Python och den gamla miljön pekar på en mapp som inte längre finns, så att programmet inte startar.
+
 ## 2026.11.14-2
 
 - Budgetuppföljningen känner igen kundfakturor som bokförts i Visma (texten "Kundfaktura till …, 165") och
