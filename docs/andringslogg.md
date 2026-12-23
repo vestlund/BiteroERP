@@ -7,6 +7,8 @@ fingeravtryck och lista över ändrade filer. Här beskrivs vad ändringarna inn
 
 - Säkerhetsuppdatering: Django 5.2.20 (rättar bl.a. SQL-injektion i `range`/`in` och XSS i
   `truncatechars_html`), pypdf 7.4.2 och sqlparse 0.6.1.
+- Dependabots förslag införda: markdown 3.11.4, coverage 7.18.0, ruff 0.17.8, actions/checkout v7 och
+  astral-sh/setup-uv v7. Lägsta versioner i pyproject.toml höjda så att de sårbara versionerna inte kan väljas.
 - Säkerhetskontrollen i GitHub ignorerar CVE-2026-137940 i Pillow (ImageMath, ingen rättad version finns än);
   systemet använder inte ImageMath.
 
