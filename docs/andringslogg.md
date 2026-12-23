@@ -3,6 +3,13 @@
 Varje version registreras automatiskt i behandlingshistoriken när den startas första gången, med
 fingeravtryck och lista över ändrade filer. Här beskrivs vad ändringarna innebär.
 
+## 2026.12.23-1
+
+- Säkerhetsuppdatering: Django 5.2.20 (rättar bl.a. SQL-injektion i `range`/`in` och XSS i
+  `truncatechars_html`), pypdf 7.4.2 och sqlparse 0.6.1.
+- Säkerhetskontrollen i GitHub ignorerar CVE-2026-137940 i Pillow (ImageMath, ingen rättad version finns än);
+  systemet använder inte ImageMath.
+
 ## 2026.12.01-1
 
 - start.bat känner igen en inaktuell Python-miljö (.venv) och skapar en ny. Det händer när uv uppdaterar

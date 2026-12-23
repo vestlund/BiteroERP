@@ -42,4 +42,5 @@ jobs:
       - name: Sök efter kända sårbarheter i beroendena (pip-audit)
         run: |
           uv export --frozen --no-dev --format requirements-txt -o krav.txt
-          uvx pip-audit -r krav.txt --disable-pip --strict --desc
+          # CVE-2026-137940 (Pillow ImageMath, ingen rättad version än): systemet använder inte ImageMath
+          uvx pip-audit -r krav.txt --disable-pip --strict --desc --ignore-vuln CVE-2026-137940
